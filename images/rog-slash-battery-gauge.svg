@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t">
+<title id="t">Drawing of three laptop lids. At 30 percent two of the seven lights are on and dim, at 60 percent four are on, at 100 percent all seven are on and bright.</title>
+<defs><filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="960" height="300"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<rect width="960" height="300" rx="8" fill="#171B19"/>
+<rect x="48" y="36" width="264" height="176" rx="12" fill="#272D2A" stroke="#3A403D" stroke-width="1.5"/>
+<rect x="134" y="213" width="92" height="5" rx="2" fill="#3A403D"/>
+<line x1="115.3" y1="186.7" x2="131.5" y2="171.0" stroke="#FFFFFF" stroke-width="7" stroke-opacity="0.42"/>
+<line x1="134.2" y1="168.4" x2="150.4" y2="152.7" stroke="#FFFFFF" stroke-width="7" stroke-opacity="0.42"/>
+<line x1="153.0" y1="150.1" x2="169.3" y2="134.4" stroke="#171B19" stroke-width="7"/>
+<line x1="171.9" y1="131.9" x2="188.1" y2="116.1" stroke="#171B19" stroke-width="7"/>
+<line x1="190.7" y1="113.6" x2="207.0" y2="97.9" stroke="#171B19" stroke-width="7"/>
+<line x1="209.6" y1="95.3" x2="225.8" y2="79.6" stroke="#171B19" stroke-width="7"/>
+<line x1="228.5" y1="77.0" x2="244.7" y2="61.3" stroke="#171B19" stroke-width="7"/>
+<g stroke="#FFFFFF" stroke-width="13" stroke-opacity="0.25" filter="url(#glow)"><line x1="115.3" y1="186.7" x2="131.5" y2="171.0"/><line x1="134.2" y1="168.4" x2="150.4" y2="152.7"/></g>
+<text x="180" y="256" text-anchor="middle" font-family="Avenir Next, Avenir, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="600" fill="#F4F7F6">30%</text>
+<rect x="348" y="36" width="264" height="176" rx="12" fill="#272D2A" stroke="#3A403D" stroke-width="1.5"/>
+<rect x="434" y="213" width="92" height="5" rx="2" fill="#3A403D"/>
+<line x1="415.3" y1="186.7" x2="431.5" y2="171.0" stroke="#FFFFFF" stroke-width="7" stroke-opacity="0.7"/>
+<line x1="434.2" y1="168.4" x2="450.4" y2="152.7" stroke="#FFFFFF" stroke-width="7" stroke-opacity="0.7"/>
+<line x1="453.0" y1="150.1" x2="469.3" y2="134.4" stroke="#FFFFFF" stroke-width="7" stroke-opacity="0.7"/>
+<line x1="471.9" y1="131.9" x2="488.1" y2="116.1" stroke="#FFFFFF" stroke-width="7" stroke-opacity="0.7"/>
+<line x1="490.7" y1="113.6" x2="507.0" y2="97.9" stroke="#171B19" stroke-width="7"/>
+<line x1="509.6" y1="95.3" x2="525.8" y2="79.6" stroke="#171B19" stroke-width="7"/>
+<line x1="528.5" y1="77.0" x2="544.7" y2="61.3" stroke="#171B19" stroke-width="7"/>
+<g stroke="#FFFFFF" stroke-width="13" stroke-opacity="0.42" filter="url(#glow)"><line x1="415.3" y1="186.7" x2="431.5" y2="171.0"/><line x1="434.2" y1="168.4" x2="450.4" y2="152.7"/><line x1="453.0" y1="150.1" x2="469.3" y2="134.4"/><line x1="471.9" y1="131.9" x2="488.1" y2="116.1"/></g>
+<text x="480" y="256" text-anchor="middle" font-family="Avenir Next, Avenir, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="600" fill="#F4F7F6">60%</text>
+<rect x="648" y="36" width="264" height="176" rx="12" fill="#272D2A" stroke="#3A403D" stroke-width="1.5"/>
+<rect x="734" y="213" width="92" height="5" rx="2" fill="#3A403D"/>
+<line x1="715.3" y1="186.7" x2="731.5" y2="171.0" stroke="#FFFFFF" stroke-width="7" stroke-opacity="1"/>
+<line x1="734.2" y1="168.4" x2="750.4" y2="152.7" stroke="#FFFFFF" stroke-width="7" stroke-opacity="1"/>
+<line x1="753.0" y1="150.1" x2="769.3" y2="134.4" stroke="#FFFFFF" stroke-width="7" stroke-opacity="1"/>
+<line x1="771.9" y1="131.9" x2="788.1" y2="116.1" stroke="#FFFFFF" stroke-width="7" stroke-opacity="1"/>
+<line x1="790.7" y1="113.6" x2="807.0" y2="97.9" stroke="#FFFFFF" stroke-width="7" stroke-opacity="1"/>
+<line x1="809.6" y1="95.3" x2="825.8" y2="79.6" stroke="#FFFFFF" stroke-width="7" stroke-opacity="1"/>
+<line x1="828.5" y1="77.0" x2="844.7" y2="61.3" stroke="#FFFFFF" stroke-width="7" stroke-opacity="1"/>
+<g stroke="#FFFFFF" stroke-width="13" stroke-opacity="0.60" filter="url(#glow)"><line x1="715.3" y1="186.7" x2="731.5" y2="171.0"/><line x1="734.2" y1="168.4" x2="750.4" y2="152.7"/><line x1="753.0" y1="150.1" x2="769.3" y2="134.4"/><line x1="771.9" y1="131.9" x2="788.1" y2="116.1"/><line x1="790.7" y1="113.6" x2="807.0" y2="97.9"/><line x1="809.6" y1="95.3" x2="825.8" y2="79.6"/><line x1="828.5" y1="77.0" x2="844.7" y2="61.3"/></g>
+<text x="780" y="256" text-anchor="middle" font-family="Avenir Next, Avenir, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="600" fill="#F4F7F6">100%</text>
+</svg>

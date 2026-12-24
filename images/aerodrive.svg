@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-labelledby="t">
+<title id="t">AeroDrive app icon, a plane seen from above</title>
+<rect x="1" y="1" width="94" height="94" rx="16" fill="#F4F7F6" stroke="#E5E5E5" stroke-width="2"/>
+<path transform="translate(15 13) scale(2.75)" d="M12,2 L14,9 L22,14 L22,17 L14,14 L14,20 L17,22 L17,23 L12,21 L7,23 L7,22 L10,20 L10,14 L2,17 L2,14 L10,9 Z" fill="#176B8F"/>
+</svg>

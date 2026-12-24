@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Keep the profile's project version labels aligned with application source.
 
-Version 1.1.1
+Version 1.2.0
 """
 from __future__ import annotations
 
@@ -12,9 +12,11 @@ import urllib.request
 from pathlib import Path
 from urllib.parse import quote
 
-VERSION = "1.1.1"
+VERSION = "1.2.0"
 OWNER = "HaytamElbouhmidi"
 PROJECTS = {
+    "Bardwidth": ("Bardwidth", "Cargo.toml", "rust"),
+    "SmartTar": ("smarttar", "smarttar.py", "python"),
     "Gmail Unsubscriber": ("gmail-unsubscriber", "gmail_unsubscriber.py", "python"),
     "Flat File Collector": ("flat-file-collector", "flatten_files.py", "python"),
     "ROG Slash Battery Gauge": ("rog-slash-battery-gauge", "slash-battery.py", "python"),
@@ -37,6 +39,8 @@ def read_remote(repo: str, path: str) -> str:
 def declared_version(source: str, kind: str) -> str:
     if kind == "android":
         pattern = r'^\s*versionName\s*=\s*["\']([^"\']+)["\']'
+    elif kind == "rust":
+        pattern = r'^version\s*=\s*["\']([^"\']+)["\']'
     else:
         pattern = r'^(?:APP_VERSION|VERSION|__version__)\s*=\s*["\']([^"\']+)["\']'
     match = re.search(pattern, source, re.MULTILINE)
