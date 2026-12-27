@@ -27,7 +27,7 @@ I build practical tools that make everyday computer tasks easier, especially for
 ![Windows](https://img.shields.io/badge/WINDOWS-123447?style=flat-square)
 ![Linux](https://img.shields.io/badge/LINUX-00843D?style=flat-square&logo=linux&logoColor=white)
 ![Testing](https://img.shields.io/badge/STATUS-TESTING-C88A00?style=flat-square)
-![Version](https://img.shields.io/badge/VERSION-1.0.0-123447?style=flat-square)
+![Version](https://img.shields.io/badge/VERSION-2.0.3-123447?style=flat-square)
 
 A music player that follows your game. Relaxed songs play while you explore and faster ones when the action starts, with smooth crossfades in between. It works with any game, new or old, plays your own files and YouTube, and can stick to video game, anime or film music.
 
