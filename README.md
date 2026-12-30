@@ -47,7 +47,7 @@ A music player that follows your game. Relaxed songs play while you explore and 
 ![Linux](https://img.shields.io/badge/LINUX-00843D?style=flat-square&logo=linux&logoColor=white)
 ![KDE Plasma](https://img.shields.io/badge/KDE%20PLASMA%20%2F%20DEsk-123447?style=flat-square)
 ![Testing](https://img.shields.io/badge/STATUS-TESTING-C88A00?style=flat-square)
-![Version](https://img.shields.io/badge/VERSION-1.0.0-123447?style=flat-square)
+![Version](https://img.shields.io/badge/VERSION-1.1.0-123447?style=flat-square)
 
 Open a downloaded Linux app, click Install and find it in your app menu. SmartTar opens AppImage, `.tar.gz`, `.tar.xz`, `.zip`, `.deb`, `.rpm`, Flatpak, `.jar` and more. It updates and removes your apps too, and it explains downloads that do not work on Linux.
 
